@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Certificado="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" Exportacion="01" Fecha="2026-02-10T14:57:38" Folio="293" FormaPago="99" LugarExpedicion="45625" MetodoPago="PPD" Moneda="MXN" NoCertificado="00001000000717464913" Serie="A" SubTotal="17845.00" TipoDeComprobante="I" Total="20700.20" Version="4.0" xsi:schemaLocation="http://www.sat.gob.mx/cfd/4 http://www.sat.gob.mx/sitio_internet/cfd/4/cfdv40.xsd" Sello="j7or9ZHKipL8L2wIXNG1VEIzYok8kilw6RXFilZlfsJwsxZbuaanUDUxiShvwyjxFhCKrLWjMriN94d28P2aeSPqLri6NBCprY/nNCThPQXZUygfZFv9wiLPjwxbfz45PKMLLrZ/cB1xu4XguE3Wtpsb1nQ1FZxOsYwe1ZtSDp6fHIBXp7+peViAMxNqU7EeUV0d5Iypnf5/cbd4B5rX+6ev7jgWwgXNPDZB3RKXrNua+IAF4KGNZkbmTu/gsRSp2ygOwx/olclgw1VcQf1SB2QWJ8mm3o39iP5NVrXiW7xbwibZ0o80xBrEMeJCB3GgKLkny5t217WQNXARxwjD4g==">
+  <cfdi:Emisor Nombre="MARIA PERLINA COVARRUBIAS CERVANTES" RegimenFiscal="612" Rfc="COCP860906CE1" />
+  <cfdi:Receptor DomicilioFiscalReceptor="59610" Nombre="ALIMENTOS PROFUSA" RegimenFiscalReceptor="601" Rfc="APR011205SH7" UsoCFDI="G03" />
+  <cfdi:Conceptos>
+    <cfdi:Concepto Cantidad="1.00" ClaveProdServ="40161504" ClaveUnidad="H87" Descripcion="FILTRO DE ACEITE" Importe="1481.00" ObjetoImp="02" Unidad="PZA" ValorUnitario="1481.00">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="1481.00" Importe="236.96" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa" />
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+    <cfdi:Concepto Cantidad="1.00" ClaveProdServ="25172707" ClaveUnidad="H87" Descripcion="FILTRO SEPARADOR AIRE / ACEITE" Importe="5964.00" ObjetoImp="02" Unidad="PZA" ValorUnitario="5964.00">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="5964.00" Importe="954.24" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa" />
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+    <cfdi:Concepto Cantidad="2.00" ClaveProdServ="12181601" ClaveUnidad="H87" Descripcion="GARRAFA DE ACEITE SINTETICO 5LTS C/UNA" Importe="10400.00" ObjetoImp="02" Unidad="PZA" ValorUnitario="5200.00">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="10400.00" Importe="1664.00" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa" />
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+  </cfdi:Conceptos>
+  <cfdi:Impuestos TotalImpuestosTrasladados="2855.20">
+    <cfdi:Traslados>
+      <cfdi:Traslado Base="17845.00" Importe="2855.20" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa" />
+    </cfdi:Traslados>
+  </cfdi:Impuestos>
+  <cfdi:Complemento><tfd:TimbreFiscalDigital xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" xsi:schemaLocation="http://www.sat.gob.mx/TimbreFiscalDigital http://www.sat.gob.mx/sitio_internet/cfd/TimbreFiscalDigital/TimbreFiscalDigitalv11.xsd" Version="1.1" UUID="4815A402-BB80-40DB-A7EA-C46B4CB49598" FechaTimbrado="2026-02-10T14:59:10" RfcProvCertif="SIF0403229F9" SelloCFD="j7or9ZHKipL8L2wIXNG1VEIzYok8kilw6RXFilZlfsJwsxZbuaanUDUxiShvwyjxFhCKrLWjMriN94d28P2aeSPqLri6NBCprY/nNCThPQXZUygfZFv9wiLPjwxbfz45PKMLLrZ/cB1xu4XguE3Wtpsb1nQ1FZxOsYwe1ZtSDp6fHIBXp7+peViAMxNqU7EeUV0d5Iypnf5/cbd4B5rX+6ev7jgWwgXNPDZB3RKXrNua+IAF4KGNZkbmTu/gsRSp2ygOwx/olclgw1VcQf1SB2QWJ8mm3o39iP5NVrXiW7xbwibZ0o80xBrEMeJCB3GgKLkny5t217WQNXARxwjD4g==" NoCertificadoSAT="00001000000717964008" SelloSAT="FiYU2+J01YRHNt1iGn/GfjUVra5CuL3v4QsmBEW4ShPUvj4UiUSsH6Hz6L1IeIArVzMJmV40hNYkm2qKj4AI8gic7OdeFQZ+fC4/+BvFl1/1snChQo0f0ZrpAcmSLJN8+y0H7XVMEKyWtdusjRju+B7oJuWknDQPgOX2WP/Lar2kLXMKrTzTt5R5O5aFUpNCpJ6G8+jYxJTyrOS9V0PjKq66EiJ6L77OhV2gqXBz6JhsixnVn5xe7dMH0NzFVo5EdGxzzJoV7iWEAbWLAIuLlr3UtpqZ2sf9LVqfbynrctfc9vQz/LFs835Hfst1omNi3lSs6a4b2SD4EWJk8Wg9Zw==" /></cfdi:Complemento>
+</cfdi:Comprobante>

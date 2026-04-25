@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard Financiero CFDI</title>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+<link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css">
+<script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+
+<style>
+body { font-family: Arial; margin: 30px; background:#f4f6f8; }
+h1 { margin-bottom: 20px; }
+
+.kpi {
+    display:inline-block;
+    background:white;
+    padding:15px;
+    margin:10px;
+    border-radius:10px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.filters input {
+    margin:5px;
+    padding:8px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>📊 Dashboard Financiero CFDI</h1>
+
+<!-- KPIs -->
+<div>
+    <div class="kpi">Total Facturas: <span id="kpi_total"></span></div>
+    <div class="kpi">Monto Total: <span id="kpi_monto"></span></div>
+    <div class="kpi">Promedio: <span id="kpi_promedio"></span></div>
+</div>
+
+<!-- Filtros -->
+<div class="filters">
+    <input type="date" id="fecha_inicio">
+    <input type="date" id="fecha_fin">
+    <input type="text" id="emisor" placeholder="Buscar Emisor">
+    <input type="text" id="rfc" placeholder="Buscar RFC">
+    <button onclick="cargarDatos()">Filtrar</button>
+</div>
+
+<!-- Gráfica -->
+<canvas id="grafica" height="100"></canvas>
+
+<!-- Tabla -->
+<table id="tabla" class="display"></table>
+
+<script>
+// =========================
+// FORMATO MONEDA
+// =========================
+function formatoMoneda(valor) {
+    return new Intl.NumberFormat('es-MX', {
+        style: 'currency',
+        currency: 'MXN'
+    }).format(valor || 0);
+}
+
+let tabla;
+let chart;
+
+function cargarDatos() {
+
+    let params = new URLSearchParams({
+        fecha_inicio: document.getElementById("fecha_inicio").value,
+        fecha_fin: document.getElementById("fecha_fin").value,
+        emisor: document.getElementById("emisor").value,
+        rfc: document.getElementById("rfc").value
+    });
+
+    fetch('/api/facturas?' + params)
+    .then(res => res.json())
+    .then(data => {
+
+        // ================= KPIs =================
+        let total = data.length;
+        let monto = data.reduce((sum, f) => sum + (f.total || 0), 0);
+        let promedio = total ? monto / total : 0;
+
+        document.getElementById("kpi_total").innerText = total;
+        document.getElementById("kpi_monto").innerText = formatoMoneda(monto);
+        document.getElementById("kpi_promedio").innerText = formatoMoneda(promedio);
+
+        // ================= AGRUPACIÓN MENSUAL =================
+        let porMes = {};
+
+        data.forEach(f => {
+            if (!f.fecha_emision) return;
+
+            let fecha = new Date(f.fecha_emision);
+            let key = fecha.getFullYear() + '-' + String(fecha.getMonth()+1).padStart(2, '0');
+
+            porMes[key] = (porMes[key] || 0) + (f.total || 0);
+        });
+
+        let labels = Object.keys(porMes).sort();
+        let valores = labels.map(k => porMes[k]);
+
+        // ================= GRÁFICA =================
+        if (chart) chart.destroy();
+
+        chart = new Chart(document.getElementById('grafica'), {
+            type: 'bar',
+            data: {
+                labels: labels,
+                datasets: [{
+                    label: 'Ventas mensuales',
+                    data: valores
+                }]
+            },
+            options: {
+                plugins: {
+                    tooltip: {
+                        callbacks: {
+                            label: function(context) {
+                                return formatoMoneda(context.raw);
+                            }
+                        }
+                    }
+                },
+                scales: {
+                    y: {
+                        ticks: {
+                            callback: function(value) {
+                                return formatoMoneda(value);
+                            }
+                        }
+                    }
+                }
+            }
+        });
+
+        // ================= TABLA =================
+        if (tabla) tabla.destroy();
+
+        tabla = $('#tabla').DataTable({
+            data: data,
+            columns: [
+                {title:'ID', data:'id'},
+                {title:'Emisor', data:'nombre_emisor'},
+                {title:'RFC', data:'rfc_emisor'},
+                {title:'Folio', data:'folio_fiscal'},
+                {title:'Fecha', data:'fecha_emision'},
+                {title:'Moneda', data:'moneda'},
+                {title:'Método', data:'metodo_pago'},
+                {title:'Forma', data:'forma_pago'},
+                {
+                    title:'Subtotal',
+                    data:'subtotal',
+                    render: function(data) {
+                        return formatoMoneda(data);
+                    }
+                },
+                {
+                    title:'Total',
+                    data:'total',
+                    render: function(data) {
+                        return formatoMoneda(data);
+                    }
+                }
+            ],
+            pageLength: 10,
+            order: [[4, 'desc']]
+        });
+
+    });
+}
+
+// Carga inicial
+cargarDatos();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sat.gob.mx/cfd/4 http://www.sat.gob.mx/sitio_internet/cfd/4/cfdv40.xsd" Version="4.0" Serie="FGDL" FormaPago="03" CondicionesDePago="Crédito de 30 Días" SubTotal="23971.00" Total="27806.36" MetodoPago="PUE" LugarExpedicion="45619" TipoDeComprobante="I" Moneda="MXN" TipoCambio="1" Exportacion="01" Folio="121751" Fecha="2026-04-07T16:38:08" NoCertificado="00001000000711948054" Sello="Wclzq8GZCsIi6GNVYZFsxCQOOsU0R2mt/E6yR1x0PUVY0xVPcRRRt3wpY1RZfoQdx35NH+9t1oJgiQNXQykY2NAu4cPOqe1SL6PiMFgKG4T7806OX1OzmNNzlNR/N1WKLQVd44g/zZEowcXeG3i4fX5+aZrRdXqLpKZ56W7BC98q+tJ52+gaOykYRelcw2yCRyXTbi/XznmeU6iKOhSxi9Z6D2a2uDHuEK1aQtObyAay/WC34HzktX6KLgy/Muvb1aUKTTA7BtLYQL84MWSYWNt8nA36K/haTxT5ucdSYbhUpArsZTyH4cGNlb+Fex3WYsWvIyHm6g1xSBS2zfQQsQ==" Certificado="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">
+    <cfdi:Emisor Rfc="MOM920318GW1" Nombre="MOMATT" RegimenFiscal="601"/>
+    <cfdi:Receptor Rfc="APR011205SH7" Nombre="ALIMENTOS PROFUSA" DomicilioFiscalReceptor="59610" RegimenFiscalReceptor="601" UsoCFDI="G03"/>
+    <cfdi:Conceptos>
+        <cfdi:Concepto ClaveProdServ="24101600" Cantidad="4" ClaveUnidad="H87" Unidad="PIEZA" NoIdentificacion="115032-302" Descripcion="RUEDA POLY 5.00x2.88x2.44 FECHA DE PEDIMENTO: 27/02/2026" ValorUnitario="1012.00" Importe="4048.00" ObjetoImp="02">
+            <cfdi:Impuestos>
+                <cfdi:Traslados>
+                    <cfdi:Traslado Base="4048.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="647.680000"/>
+                </cfdi:Traslados>
+            </cfdi:Impuestos>
+            <cfdi:InformacionAduanera NumeroPedimento="26  24  3407  6000399"/>
+        </cfdi:Concepto>
+        <cfdi:Concepto ClaveProdServ="24101600" Cantidad="4" ClaveUnidad="H87" Unidad="PIEZA" NoIdentificacion="125069-302" Descripcion="RUEDA 6.x2.88x3.15x0.80 A-125069-35 FECHA DE PEDIMENTO: 13/03/2026" ValorUnitario="1337.00" Importe="5348.00" ObjetoImp="02">
+            <cfdi:Impuestos>
+                <cfdi:Traslados>
+                    <cfdi:Traslado Base="5348.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="855.680000"/>
+                </cfdi:Traslados>
+            </cfdi:Impuestos>
+            <cfdi:InformacionAduanera NumeroPedimento="26  24  3407  6000512"/>
+        </cfdi:Concepto>
+        <cfdi:Concepto ClaveProdServ="24101600" Cantidad="1" ClaveUnidad="H87" Unidad="PIEZA" NoIdentificacion="127723-302" Descripcion="RUEDA CASTER 8 x 4 x 2.33 FECHA DE PEDIMENTO: 13/03/2026" ValorUnitario="2219.00" Importe="2219.00" ObjetoImp="02">
+            <cfdi:Impuestos>
+                <cfdi:Traslados>
+                    <cfdi:Traslado Base="2219.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="355.040000"/>
+                </cfdi:Traslados>
+            </cfdi:Impuestos>
+            <cfdi:InformacionAduanera NumeroPedimento="26  24  3407  6000512"/>
+        </cfdi:Concepto>
+        <cfdi:Concepto ClaveProdServ="24101600" Cantidad="2" ClaveUnidad="H87" Unidad="PIEZA" NoIdentificacion="121786S002" Descripcion="PLACA PIVOTE ANTES 121786-002 RANURADO FECHA DE PEDIMENTO: 27/02/2026" ValorUnitario="2224.00" Importe="4448.00" ObjetoImp="02">
+            <cfdi:Impuestos>
+                <cfdi:Traslados>
+                    <cfdi:Traslado Base="4448.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="711.680000"/>
+                </cfdi:Traslados>
+            </cfdi:Impuestos>
+            <cfdi:InformacionAduanera NumeroPedimento="26  24  3407  6000398"/>
+        </cfdi:Concepto>
+        <cfdi:Concepto ClaveProdServ="24101600" Cantidad="2" ClaveUnidad="H87" Unidad="PIEZA" NoIdentificacion="121786S001" Descripcion="PLACA PIVOTE ANTES 121786-001SIN RANURA FECHA DE PEDIMENTO: 03/10/2025" ValorUnitario="2224.00" Importe="4448.00" ObjetoImp="02">
+            <cfdi:Impuestos>
+                <cfdi:Traslados>
+                    <cfdi:Traslado Base="4448.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="711.680000"/>
+                </cfdi:Traslados>
+            </cfdi:Impuestos>
+            <cfdi:InformacionAduanera NumeroPedimento="25  24  3407  5002239"/>
+        </cfdi:Concepto>
+        <cfdi:Concepto ClaveProdServ="24101600" Cantidad="4" ClaveUnidad="H87" Unidad="PIEZA" NoIdentificacion="111858-002" Descripcion="BUJE FECHA DE PEDIMENTO: 13/03/2026" ValorUnitario="338.00" Importe="1352.00" ObjetoImp="02">
+            <cfdi:Impuestos>
+                <cfdi:Traslados>
+                    <cfdi:Traslado Base="1352.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="216.320000"/>
+                </cfdi:Traslados>
+            </cfdi:Impuestos>
+            <cfdi:InformacionAduanera NumeroPedimento="26  24  3407  6000512"/>
+        </cfdi:Concepto>
+        <cfdi:Concepto ClaveProdServ="24101600" Cantidad="4" ClaveUnidad="H87" Unidad="PIEZA" NoIdentificacion="065084-015" Descripcion="BUJES FECHA DE PEDIMENTO: 13/03/2026" ValorUnitario="227.00" Importe="908.00" ObjetoImp="02">
+            <cfdi:Impuestos>
+                <cfdi:Traslados>
+                    <cfdi:Traslado Base="908.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="145.280000"/>
+                </cfdi:Traslados>
+            </cfdi:Impuestos>
+            <cfdi:InformacionAduanera NumeroPedimento="26  24  3407  6000526"/>
+        </cfdi:Concepto>
+        <cfdi:Concepto ClaveProdServ="78181500" Cantidad="1" ClaveUnidad="E48" Unidad="SERVICIO" NoIdentificacion="MISCELANEO" Descripcion="envio segun instrucciones" ValorUnitario="1200.00" Importe="1200.00" ObjetoImp="02">
+            <cfdi:Impuestos>
+                <cfdi:Traslados>
+                    <cfdi:Traslado Base="1200.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="192.000000"/>
+                </cfdi:Traslados>
+            </cfdi:Impuestos>
+        </cfdi:Concepto>
+    </cfdi:Conceptos>
+    <cfdi:Impuestos TotalImpuestosTrasladados="3835.36">
+        <cfdi:Traslados>
+            <cfdi:Traslado Base="23971.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="3835.36"/>
+        </cfdi:Traslados>
+    </cfdi:Impuestos>
+    <cfdi:Complemento>
+        <tfd:TimbreFiscalDigital xsi:schemaLocation="http://www.sat.gob.mx/TimbreFiscalDigital http://www.sat.gob.mx/sitio_internet/cfd/TimbreFiscalDigital/TimbreFiscalDigitalv11.xsd" Version="1.1" UUID="e817073c-85cb-4015-8225-44efa7875567" FechaTimbrado="2026-04-07T16:38:10" RfcProvCertif="LSO1306189R5" SelloCFD="Wclzq8GZCsIi6GNVYZFsxCQOOsU0R2mt/E6yR1x0PUVY0xVPcRRRt3wpY1RZfoQdx35NH+9t1oJgiQNXQykY2NAu4cPOqe1SL6PiMFgKG4T7806OX1OzmNNzlNR/N1WKLQVd44g/zZEowcXeG3i4fX5+aZrRdXqLpKZ56W7BC98q+tJ52+gaOykYRelcw2yCRyXTbi/XznmeU6iKOhSxi9Z6D2a2uDHuEK1aQtObyAay/WC34HzktX6KLgy/Muvb1aUKTTA7BtLYQL84MWSYWNt8nA36K/haTxT5ucdSYbhUpArsZTyH4cGNlb+Fex3WYsWvIyHm6g1xSBS2zfQQsQ==" NoCertificadoSAT="00001000000719545303" SelloSAT="FE/8L8FHK5s4GtQTHd9oN6NurdOsWBA+FG3plIxsDB6RlTQk3hEvAlbolRD2LAgKYjsHUqPw8fgrL2HUwxDEVRKH9nPbnkQB6LzDdl/T3PJhHwABdN+3y0Crq5onkFQQ1xk3tpO4VLSknW4ZCro8Y2YxoNWRjJB5hRJcurzqIZ+RFLukqG/D/Y9an+QY+sMHL8c1/OD9fxUA7TJsT0yRGhziVI/ZWjRphzQKFfU2UphfoJvcZ+7VQE+VhjiihQ7No3Ldrxs87Ny/4bimx50PbRbYmrwkqU3kyA7YI8zs1wYZwyM+t7HBVScHOZ1PQZ0eWJY1H6l8AM2atSObsODPKQ==" xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+    </cfdi:Complemento>
+</cfdi:Comprobante>
